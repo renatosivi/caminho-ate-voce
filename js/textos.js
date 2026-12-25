@@ -73,7 +73,7 @@ const TEXTOS = {
   noite: [["", "A noite caiu. Lá no alto, uma estrela espera para brilhar."]],
   coruja: [
     ["Coruja", "Uuh... A noite está escura na montanha."],
-    ["Coruja", "Acenda os 3 lampiões (aperte A) para a estrela mostrar o caminho."],
+    ["Coruja", "Acenda as 3 lamparinas (aperte A) para a estrela mostrar o caminho."],
   ],
   corujaPronto: [["Coruja", "Uuh! Olhe a estrela. Ele está logo ali em cima."]],
   placa3: [["Placa", "MONTANHA DA ESTRELA. No topo, uma cabana e um coração esperando."]],

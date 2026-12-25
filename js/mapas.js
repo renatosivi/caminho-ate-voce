@@ -106,7 +106,7 @@ const FASES = [
     ],
     inicio: [11, 22],
     portao: [[11, 6], [12, 6]],
-    objetivo: { tipo: 'lampiao', total: 3, rotulo: 'Lampiões' },
+    objetivo: { tipo: 'lampiao', total: 3, rotulo: 'Lamparinas' },
     itens: [[2, 9], [21, 12], [3, 17]],
     cabana: [9, 1],
     npcs: [{ x: 13, y: 20, tipo: 'coruja' }, { x: 12, y: 4, tipo: 'renato' }],
