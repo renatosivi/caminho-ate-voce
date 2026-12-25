@@ -73,7 +73,7 @@ const Arte = (() => {
     '......kkkkkk......', '....kkiiiiiikk....', '...kiiiIIIiiiik...', '..kiiIIiiiiiiiik..',
     '..kiiIiiiiiiiiik..', '..kiiiiaaaaiiiik..', '..kiiaaaaaaaaiik..', '..kiiaaaaaaaaiik..',
     '..kiiaiiaaiiaiik..', '..kiiaakaakaaiik..', '..kiiaaaaAaaaiik..', '..kiiaaiiiiaaiik..',
-    '..kiiaamwwmaaiik..', '..kiikaaaaaakiik..', '..kiikkAAAAkkiik..',
+    '..kiiaAaaaaAaiik..', '..kiikaqqqqakiik..', '..kiikkAAAAkkiik..',
     '..kiijkttttkjiik..', '.kjiijttttttjiijk.', 'kjJjkjwtwwtwjkjJjk', 'kjjjkjwwwwwwjkjjjk',
     'kcckkctwttwtckkcck', 'kaak.kjttttjk.kaak', '.....kkkkcckkkk...',
     '....kzzzkkzzzk....', '....kzzzkkzzzk....', '....kzzzkkzzzk....', '...kjcjjkkjjcjk...',
@@ -83,7 +83,7 @@ const Arte = (() => {
     '......kkkkkk......', '....kkiiiiiikk....', '...kiiIIIiiiiik...', '..kiiIiiiiiiiiik..',
     '..kiiiiiiiiiiiik..', '.kiiaiiiiiiiiiik..', '.kaaaaiiiiiiiiik..', '.kaaaaaaiiiiiiik..',
     '.kaiiiaaiiiiiiik..', '.kaakaaaaiiiiiik..', 'kaaaaaaaiiiiiiik..', '.kiiiaaaaiiiiiik..',
-    '.kammaaaaiiiiik...', '..kaaaaaakiiiik...', '...kkkkaak.kk.....',
+    '.kaaaaAaaiiiiik...', '..kaqqqaakiiiik...', '...kkkkaak.kk.....',
     '....kjjttkiiik....', '...kjjttjjiiijjk..', '..kjtwtjjJiiijjk..', '..kjtwwjjJjjjjk...',
     '..kjtwtjjJjjjk....', '..kaajjjjJjjjk....', '....kkcckkkkkk....', '.....kzzzzzzk.....',
     '.....kzzzzzzk.....', '.....kzzzzzzk.....', '....kjcjjjjjk.....', '....kkkkkkkkk.....'];
@@ -457,7 +457,7 @@ const Arte = (() => {
       olhoFeliz(89, 55); olhoFeliz(100, 55);
       rect(g, 93, 56, 1, 5, PAL.A); rect(g, 92, 60, 2, 1, PAL.A);
       rect(g, 89, 63, 11, 2, PAL.i); rect(g, 88, 62, 1, 2, PAL.i); rect(g, 100, 62, 1, 2, PAL.i);
-      rect(g, 90, 66, 9, 1, PAL.k); rect(g, 91, 67, 7, 1, PAL.w); rect(g, 92, 68, 5, 1, PAL.m);
+      rect(g, 90, 66, 1, 1, PAL.m); rect(g, 98, 66, 1, 1, PAL.m); rect(g, 91, 67, 7, 1, PAL.m);
       g.restore();
 
       /* cabeça dela: óculos redondos, cabelo repartido ao meio e tiara */
