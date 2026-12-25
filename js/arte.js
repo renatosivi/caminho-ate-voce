@@ -73,7 +73,7 @@ const Arte = (() => {
     '......kkkkkk......', '....kkiiiiiikk....', '...kiiiIIIiiiik...', '..kiiIIiiiiiiiik..',
     '..kiiIiiiiiiiiik..', '..kiiiiaaaaiiiik..', '..kiiaaaaaaaaiik..', '..kiiaaaaaaaaiik..',
     '..kiiaiiaaiiaiik..', '..kiiaakaakaaiik..', '..kiiaaaaAaaaiik..', '..kiiaaiiiiaaiik..',
-    '..kiiaAaaaaAaiik..', '..kiikaqqqqakiik..', '..kiikkAAAAkkiik..',
+    '..kiiaaaaaaaaiik..', '..kiikaaaaaakiik..', '..kiikkAAAAkkiik..',
     '..kiijkttttkjiik..', '.kjiijttttttjiijk.', 'kjJjkjwtwwtwjkjJjk', 'kjjjkjwwwwwwjkjjjk',
     'kcckkctwttwtckkcck', 'kaak.kjttttjk.kaak', '.....kkkkcckkkk...',
     '....kzzzkkzzzk....', '....kzzzkkzzzk....', '....kzzzkkzzzk....', '...kjcjjkkjjcjk...',
@@ -83,7 +83,7 @@ const Arte = (() => {
     '......kkkkkk......', '....kkiiiiiikk....', '...kiiIIIiiiiik...', '..kiiIiiiiiiiiik..',
     '..kiiiiiiiiiiiik..', '.kiiaiiiiiiiiiik..', '.kaaaaiiiiiiiiik..', '.kaaaaaaiiiiiiik..',
     '.kaiiiaaiiiiiiik..', '.kaakaaaaiiiiiik..', 'kaaaaaaaiiiiiiik..', '.kiiiaaaaiiiiiik..',
-    '.kaaaaAaaiiiiik...', '..kaqqqaakiiiik...', '...kkkkaak.kk.....',
+    '.kaaaaaaaiiiiik...', '..kaaaaaakiiiik...', '...kkkkaak.kk.....',
     '....kjjttkiiik....', '...kjjttjjiiijjk..', '..kjtwtjjJiiijjk..', '..kjtwwjjJjjjjk...',
     '..kjtwtjjJjjjk....', '..kaajjjjJjjjk....', '....kkcckkkkkk....', '.....kzzzzzzk.....',
     '.....kzzzzzzk.....', '.....kzzzzzzk.....', '....kjcjjjjjk.....', '....kkkkkkkkk.....'];
@@ -456,8 +456,9 @@ const Arte = (() => {
       rect(g, 85, 49, 7, 2, PAL.i); rect(g, 97, 49, 7, 2, PAL.i);
       olhoFeliz(89, 55); olhoFeliz(100, 55);
       rect(g, 93, 56, 1, 5, PAL.A); rect(g, 92, 60, 2, 1, PAL.A);
-      rect(g, 89, 63, 11, 2, PAL.i); rect(g, 88, 62, 1, 2, PAL.i); rect(g, 100, 62, 1, 2, PAL.i);
-      rect(g, 90, 66, 1, 1, PAL.m); rect(g, 98, 66, 1, 1, PAL.m); rect(g, 91, 67, 7, 1, PAL.m);
+      rect(g, 91, 62, 3, 1, PAL.i); rect(g, 95, 62, 3, 1, PAL.i); rect(g, 89, 63, 11, 1, PAL.i); // bigode
+      rect(g, 88, 64, 3, 1, PAL.i); rect(g, 98, 64, 3, 1, PAL.i);
+      rect(g, 92, 67, 5, 1, PAL.q); // boca fechada
       g.restore();
 
       /* cabeça dela: óculos redondos, cabelo repartido ao meio e tiara */
